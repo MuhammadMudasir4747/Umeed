@@ -1,6 +1,0 @@
-- Improve variable naming
-- Add validation for price
-- remove unused console logs
-- delete the product logic in product.js and use it as
-    -  function coz it has been mentioned multiple times 
-       - in different files as well.
